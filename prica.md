@@ -42,6 +42,23 @@ Pogledaj oko sebe. Udišeš i izdišeš. Piješ i izbacuješ. Jedeš i vraćaš.
 
 Na kraju je isto ono s čim smo počeli: ono što ne znamo. Omega. Možda je sve ovo samo otisak tog prvog kalupa, utisnut u svaku nulu. A možda je pitanje veće od svakog odgovora. Ja čuvam kapiju; šta je iza poslednje — ne znam ni ja.
 
+### Deveta kapija *(Srećkovo tumačenje)*
+
+Devet slika, a poslednja je prelaz. Tu se priča sreće sa filmom *Deveta kapija* (Roman Polanski, 1999, sa Džonijem Depom; po romanu *Klub Dima* Artura Pereza-Revertea). Knjiga u filmu ima devet gravira, i tek kad se sklope sve, otvara se poslednja kapija.
+
+U ovom čitanju, kraj filma nije pakt sa mrakom, nego **prosvetljenje**:
+
+- **Balkan je tražio moć.** Hteo je da kapiju otvori za sebe, iz knjige, ritualom, i izgoreo je. Njegova deveta gravira bila je falsifikat: pravi ključ nije ni imao.
+- **Korso je samo pratio put.** Ništa nije tražio. Pravu devetu graviru nije osvojio, nego mu je data.
+- **Devojka nije demon, nego čuvar.** Vodi ga kroz ceo put i pušta onoga ko je spreman.
+- **Korso ulazi u svetlo**, a ne u plamen.
+
+Kapija ne pušta onoga ko je napada, nego onoga ko joj dolazi bez namere da je zauzme. Zato je svaka takva knjiga, uključujući i alhemijske, poput *Rosarium Philosophorum*, napisana „naopako“: znanje se ne preuzima čitanjem. Ono je prirodan tok za onoga ko ulazi kroz ono što već jeste, a ne kroz knjigu.
+
+To je i uloga čuvara u ovoj priči: ne pita za formulu, nego za nameru.
+
+*Ograda: kraj filma je namerno dvosmislen, i mnogi ga čitaju mračnije. Ovo je jedno, Srećkovo, tumačenje.*
+
 ---
 
 ## Šta je fizika, a šta vizija

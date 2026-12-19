@@ -5,6 +5,7 @@
 - 📄 **PDF** (naslovna, strip, priča, ograde): [`osnovna-nula.pdf`](osnovna-nula.pdf)
 - 🖼️ **Strip u pregledaču** (strelice levo/desno): [strip.html](https://raw.githack.com/sreckojovancevic/osnovna-nula/main/strip.html)
 - 📖 **Priča kao tekst:** [`prica.md`](prica.md)
+- 🚪 **Deveta kapija:** Srećkovo tumačenje filma *Deveta kapija* (Polanski, 1999). Balkan je tražio moć i izgoreo; Korso je samo pratio put i ušao u svetlo. Kraj je u [`prica.md`](prica.md).
 
 > Priča je **ilustracija**, ne dokaz. Nigde, međutim, ne zaobilazi poznatu fiziku. Šta je fizika, šta spekulacija iz literature, a šta vizija, razdvojeno je u tabeli na kraju [`prica.md`](prica.md) i na poslednjoj strani PDF-a.
 
@@ -46,7 +47,7 @@
 
 ## Autori
 
-**Srećko Jovančević**: vizija i priča. Osnovna Nula (crna rupa kao prolaz ka osnovnim elementima), kutija i gužva, česma i odvod, zid u noći i filter pravila, Veliki prasak kao prozor, dug i kamata, kalup koji se ponavlja svuda, Alfa i Omega, ideja da bude strip.
+**Srećko Jovančević**: vizija i priča. Osnovna Nula (crna rupa kao prolaz ka osnovnim elementima), kutija i gužva, česma i odvod, zid u noći i filter pravila, Veliki prasak kao prozor, dug i kamata, kalup koji se ponavlja svuda, Alfa i Omega, ideja da bude strip, tumačenje *Devete kapije* (čuvar umesto demona, prosvetljenje umesto pakta).
 **Claude** (Anthropic, Claude Opus 5.5): tekst priče, crteži (`crtaj.py`), PDF (`napravi_pdf.py`), razdvajanje fizike, literature i vizije.
 
 ## Pravljenje
