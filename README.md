@@ -9,6 +9,12 @@
 
 > Priča je **ilustracija**, ne dokaz. Nigde, međutim, ne zaobilazi poznatu fiziku. Šta je fizika, šta spekulacija iz literature, a šta vizija, razdvojeno je u tabeli na kraju [`prica.md`](prica.md) i na poslednjoj strani PDF-a.
 
+## Šta je Osnovna Nula
+
+> **Osnovna Nula je početak koji u sebi nosi nacrt celine.** U nuli se prepoznaje pravilo, a sama nula se smatra početkom. *(Srećkova definicija, 25. dec 2026.)*
+
+Matematička uporišta, za analitičke strukture: analitička funkcija je potpuno određena svojim izvodima u jednoj tački (Tejlorov red; u nuli Maklorenov), a zeta se potpuno rekonstruiše samo iz svojih nula (Adamarov proizvod), koje preko eksplicitne formule nose i sve proste brojeve. Pravilo u nuli nema težinu; težinu dobija tek primena u nosaču. U fizici je granica primene crna rupa: računar u koji se natrpa previše energije da bi brže računao uruši se u crnu rupu (Lojd, 2000). Detalji i ograde su u repou [tezina-broja](https://github.com/sreckojovancevic/tezina-broja) („Osnovna Nula: definicija“ i „Kutija za nule zete“).
+
 ## Strip
 
 ![alfa](table/00_alfa.svg)
